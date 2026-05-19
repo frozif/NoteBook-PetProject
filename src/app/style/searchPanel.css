@@ -1,0 +1,86 @@
+/* --------------- */
+/* Панель для поиска  */
+
+.Notebook_InputPanel_PanelSearch{
+    font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c3e50;
+    border-radius: 10px;
+  letter-spacing: 0.5px;
+  outline: none;
+    border: 2px solid #b3d9ff;
+  padding: 10px;
+   padding-right: 40px; 
+}
+
+
+.Notebook_InputPanel_PanelSearch:focus{
+  border-color: #4da6ff;
+  box-shadow: 0 0 8px rgba(77, 166, 255, 0.4);
+}
+
+
+
+.Xdelete_Search_btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+
+
+
+.Xdelete_Search_btn.xBtnMain{
+    position: absolute;
+    top: 30%;
+    left: 90%;
+} 
+
+.search{
+  display: flex;
+  align-items:center;
+  position: relative;
+}
+
+
+/* --------------- */ 
+
+/* адаптация  */
+
+
+@media (max-width: 450px) {
+
+
+
+  .search {
+    width: 100%;
+  }
+
+  .Notebook_InputPanel_PanelSearch {
+    width: 100%;
+    font-size: 14px;
+    padding: 8px 35px 8px 10px;
+    border-radius: 8px;
+}
+
+  .Notebook_InputPanel_PanelSearch:focus {
+    box-shadow: 0 0 6px rgba(77, 166, 255, 0.25);
+  }
+
+  .Xdelete_Search_btn.xBtnMain {
+    top: 50%;
+    right: 10px;
+    left: auto;
+    transform: translateY(-50%);
+    width: 22px;
+    height: 22px;
+  }
+  
+}

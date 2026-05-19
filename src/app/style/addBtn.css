@@ -1,0 +1,35 @@
+/* --------------- */
+/* Кнопка для добавления заметки */
+
+
+.Notebook_InputPanel_AddBtn{
+  background-color: #4da6ff;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Notebook_InputPanel_AddBtn:hover{
+  background-color: #2f80ed;
+}
+
+
+/* --------------- */ 
+
+/* адаптация  */
+
+
+@media (max-width: 450px) {
+
+  .Notebook_InputPanel_AddBtn {
+width: 100%;    
+padding: 8px 12px; 
+font-size: 14px;
+border-radius: 8px;
+min-height: 44px
+}
+
+}

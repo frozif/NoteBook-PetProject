@@ -1,0 +1,92 @@
+/* -------------------- */
+/* Панель для добавления title и subtitle в заметку */
+
+
+/* -------------------- */
+/* Панель добавления title */
+
+
+.Notebook_InputPanel_title{
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c3e50;
+    border-radius: 10px;
+  letter-spacing: 0.5px;
+  outline: none;
+    border: 2px solid #b3d9ff;
+  padding: 10px;
+}
+
+
+.Notebook_InputPanel_title:focus,
+.Notebook_InputPanel_Panel:focus {
+  border-color: #4da6ff;
+  box-shadow: 0 0 8px rgba(77, 166, 255, 0.4);
+}
+
+
+
+.Notebook_InputPanel_title.error{
+    border: 1px solid red;
+}
+
+/* -------------------- */
+
+
+/* Панель добавления subtitle */
+
+
+.Notebook_InputPanel_Panel{
+    border-radius: 10px;  
+    width: 96%;
+    padding: 5px;
+  min-height: 120px;
+    font-family: 'Poppins', sans-serif;
+      border: 2px solid #b3d9ff;
+  color: #2c3e50;
+   resize: none; 
+  outline: none;
+  transition: 0.3s;
+}
+
+
+.Notebook_InputPanel_Panel::placeholder {
+  color: #7f8c8d;
+}
+
+.Notebook_InputPanel_Panel.error{
+    border: 1px solid red;
+}
+
+
+
+
+/* --------------- */ 
+
+/* адаптация  */
+
+
+@media (max-width: 450px) {
+
+
+  .Notebook_InputPanel_title {
+    width: 90%;
+    font-size: 16px;
+    padding: 8px;
+    border-radius: 8px;
+  }
+
+  .Notebook_InputPanel_Panel {
+    width: 90%;
+    min-height: 90px;
+    padding: 6px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+
+  .Notebook_InputPanel_Panel::placeholder {
+    font-size: 13px;
+  }
+
+}

@@ -1,0 +1,285 @@
+/* Основная панель */
+
+
+.Notebook_CardsPanel_Main input {
+  border: none;
+  background: transparent;
+  border-bottom: 1px solid #ddd;
+  padding: 4px 0;
+}
+
+.Notebook_CardsPanel_Main input:focus {
+  border-bottom: 2px solid #4a90e2;
+}
+
+
+
+/* --------------- */
+/* Карточка с Заметкой */
+
+.Notebook_CardsPanel{
+  margin-top: 50px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+
+.Notebook_CardsPanel_Main{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items:flex-start;
+      background-color: #fff;
+  position: relative;
+  border-radius: 14px;
+  padding: 14px;
+  width: 90%;
+  max-width: 300px;
+  border: 1px solid #e6f2ff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+
+  font-family: 'Poppins', sans-serif;
+  color: #2c3e50;
+  transition: 0.3s;
+  margin-top: 10px;
+  gap: 8px;
+    background-image:
+    linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px);
+  background-size: 100% 28px;
+
+  font-family: "Segoe UI", sans-serif;
+  color: #222;
+  line-height: 28px;
+}
+
+.Notebook_CardsPanel_Main::before{
+    content: "";
+  position: absolute;
+  top: 0;
+  left: 60px;
+  width: 2px;
+  height: 100%;
+  background: rgba(255, 0, 0, 0.15);
+  border-radius: 2px;
+}
+
+.Notebook_CardsPanel_Main::after {
+  content: "";
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.08);
+}
+
+
+.Notebook_CardsPanel_Main.active {
+display: none
+}
+
+/* --------------- */
+/* title и subTitle карточки */
+
+.Notebook_CardsPanel_title,
+.Notebook_CardsPanel_subtitle{
+    word-break: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+  width: 300px;
+}
+
+.Notebook_CardsPanel_title{
+    font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+
+}
+
+.Notebook_CardsPanel_subtitle{
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  max-height: 300px;
+}
+
+
+
+.Notebook_CardsPanel_title_Main,
+.Notebook_CardsPanel_subtitle_Main{
+  display: flex;
+flex-direction: column;
+}
+
+.Notebook_CardsPanel_title_Main,
+.Notebook_CardsPanel_subtitle_Main{
+width: 150px;
+
+}
+
+
+.Notebook_CardsPanel_subtitle_Main{
+word-break: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    width: 300px;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+
+.Notebook_CardsPanel_title_Main button,
+.Notebook_CardsPanel_subtitle_Main button{
+ border: none;
+ background: transparent;
+}
+.Notebook_CardsPanel_Main:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* --------------- */
+
+/* панель для изменения текста */
+
+
+.Notebook_CardsPanel_Edit_Panel{
+  display: flex;
+  margin-top: auto;
+  align-self: flex-end;
+  gap: 30px;
+  flex-direction: row-reverse;
+}
+
+/* --------------- */
+
+/* кнопка save  */
+
+
+.Notebook_CardsPanel_SaveBtn{
+    border: none;
+  background: transparent;
+  display: flex;
+  font-size: 12px;
+
+}
+
+/* --------------- */
+
+/* Кнопка редактировать  */
+
+.Notebook_CardsPanel_Edit{
+  border: none;
+  background: transparent;
+  display: flex;
+  font-size: 12px;
+}
+
+
+--------------- 
+
+/* title и subTitle листа */
+
+
+.Notebook_CardsPanel_InputEdit{
+  display: flex;
+  align-items:center;
+
+}
+
+.Notebook_CardsPanel_InputEdit input , textarea {
+    width: 100%;
+  border: none;
+  outline: none;
+
+  background: transparent;
+  font-family: inherit;
+
+  border-bottom: 1px solid #ddd;
+margin-top: 10px;
+  padding: 6px 0;
+}
+
+.Notebook_CardsPanel_subtitle_InputEdit{
+  display: flex;
+}
+
+.Notebook_CardsPanel_InputEdit input:focus,
+textarea:focus {
+ border-bottom: 2px solid #4a90e2;
+}
+
+
+
+.Notebook_CardsPanel_InputEdit textarea{ 
+  resize: none;
+    min-height: 80px;
+}
+
+/* --------------- */ 
+
+/* адаптация  */
+
+
+@media (max-width: 450px) {
+
+
+  .Notebook_CardsPanel {
+    gap: 10px;
+    margin-top: 15px;
+    padding: 0 5px;
+  }
+
+  .Notebook_CardsPanel_Main {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+  }
+
+  .Notebook_CardsPanel_title,
+  .Notebook_CardsPanel_subtitle {
+    width: 100%;
+  }
+
+  .Notebook_CardsPanel_title {
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  .Notebook_CardsPanel_subtitle {
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  .Notebook_CardsPanel_title_Main,
+  .Notebook_CardsPanel_subtitle_Main {
+    width: 100%;
+  }
+
+  .Notebook_CardsPanel_InputEdit input,
+  .Notebook_CardsPanel_InputEdit textarea {
+    font-size: 13px;
+    padding: 4px 0;
+  }
+
+  .Notebook_CardsPanel_Edit_Panel {
+    gap: 10px;
+  }
+
+  .Notebook_CardsPanel_SaveBtn,
+  .Notebook_CardsPanel_Edit {
+    font-size: 11px;
+  }
+
+    .Notebook_CardsPanel_Main::before {
+    left: 30px;
+  }
+
+  .Notebook_CardsPanel_Main::after {
+    top: 25px;
+  }
+}
